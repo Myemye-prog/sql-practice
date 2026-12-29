@@ -1,11 +1,58 @@
-| NAME        | CONTINENT | CAPITAL         | POPULATION | GDP         |
-=========================================================================
-| Afghanistan | Asia     | Kabul            | 25500100   | 20364000000 |
-| Albania     | Europe   | Tirana           | 2821977    | 12044000000 |
-| Algeria     | Africa   | Algiers          | 38700000   | 207021000000|
-| Andorra     | Europe   | Andorra la Vella | 76098      | 3222000000  |
-| Angola      | Africa   | Luanda           | 19183590   | 116308000000|
-
+World Table
+============
+==============================================================================================================
+| NAME                          | CONTINENT     | AREA    | POPULATION | GDP           | CAPITAL             |
+==============================================================================================================
+| Afghanistan                   | Asia          | 652230  | 25500100   | 20364000000   | Kabul               |
+| Albania                       | Europe        | 28748   | 2821977    | 12044000000   | Tirana              |
+| Algeria                       | Africa        | 2381741 | 38700000   | 207021000000  | Algiers             |
+| Andorra                       | Europe        | 468     | 76098      | 3222000000    | Andorra la Vella    |
+| Angola                        | Africa        | 1246700 | 19183590   | 116308000000  | Luanda              |
+| Antigua and Barbuda           | Caribbean     | 442     | 86295      | 1176000000    | St. John's          |
+| Colombia                      | South America | 1141748 | 47662000   | 369813000000  | Bogotá              |
+| Armenia                       | Eurasia       | 29743   | 3017400    | 9950000000    | Yerevan             |
+| Australia                     | Oceania       | 7692024 | 23545500   | 1564419000000 | Canberra            |
+| Austria                       | Europe        | 83871   | 8504850    | 394458000000  | Vienna              |
+| Azerbaijan                    | Asia          | 86600   | 9477100    | 68727000000   | Baku                |
+| Bahamas                       | Caribbean     | 13878   | 351461     | 8043000000    | Nassau              |
+| Bahrain                       | Asia          | 765     | 1234571    | 30362000000   | Manama              |
+| Bangladesh                    | Asia          | 147570  | 156557000  | 127195000000  | Dhaka               |
+| Barbados                      | Caribbean     | 430     | 285000     | 4533000000    | Bridgetown          |
+| Belarus                       | Europe        | 207600  | 9467000    | 63259000000   | Minsk               |
+| Belgium                       | Europe        | 30528   | 11198638   | 483402000000  | City of Brussels    |
+| Belize                        | North America | 22966   | 349728     | 1554000000    | Belmopan            |
+| Benin                         | Africa        | 112622  | 9988068    | 7557000000    | Porto-Novo          |
+| Bhutan                        | Asia          | 38394   | 749090     | 1861000000    | Thimphu             |
+| Brazil                        | South America | 8515767 | 202794000  | 2254109000000 | Brasília            |
+| Bosnia and Herzegovina        | Europe        | 51209   | 3791622    | 17319000000   | Sarajevo            |
+| Botswana                      | Africa        | 582000  | 2024904    | 14410000000   | Gaborone            |
+| Argentina                     | South America | 2780400 | 42669500   | 477028000000  | Buenos Aires        |
+| Brunei                        | Asia          | 5765    | 393162     | 16954000000   | Bandar Seri Begawan |
+| Bulgaria                      | Europe        | 110879  | 7245677    | 50972000000   | Sofia               |
+| Burkina Faso                  | Africa        | 272967  | 17322796   | 10687000000   | Ouagadougou         |
+| Burundi                       | Africa        | 27834   | 9420248    | 2257000000    | Bujumbura           |
+| Cambodia                      | Asia          | 181035  | 15184116   | 14038000000   | Phnom Penh          |
+| Cameroon                      | Africa        | 475442  | 20386799   | 26094000000   | Yaoundé             |
+| Canada                        | North America | 9984670 | 35427524   | 1585000000000 | Ottowa              |
+| Cape Verde                    | Africa        | 4033    | 491875     | 1903000000    | Praia               |
+| Côte d'Ivoire                 | Africa        | 322483  | 23919000   | 34506000000   | Yamoussoukro        |
+| Central African Republic      | Africa        | 622984  | 4709000    | 2184000000    | Bangui              |
+| Chad                          | Africa        | 1284000 | 13211000   | 10183000000   | N'Djamena           |
+| Chile                         | South America | 756102  | 17773000   | 268314000000  | Santiago            |
+| China                         | Asia          | 9596961 | 1365370000 | 8358400000000 | Beijing             |
+| Bolivia                       | South America | 1098581 | 10027254   | 27035000000   | Sucre               |
+| Comoros                       | Africa        | 1862    | 743798     | 616000000     | Moroni              |
+| Congo, Democratic Republic of | Africa        | 2345000 | 69360000   | null          | Kinshasa            |
+| Congo, Republic of            | Africa        | 342000  | 4559000    | null          | Brazzaville         |
+| Costa Rica                    | North America | 51100   | 4667096    | 45107000000   | San José            |
+| Croatia                       | Europe        | 56594   | 4290612    | 56447000000   | Zagreb              |
+| Cuba                          | Caribbean     | 109884  | 11167325   | 71017000000   | Havana              |
+| Cyprus                        | Asia          | 9251    | 865878     | 22768000000   | Nicosia             |
+| Czech Republic                | Europe        | 78865   | 10517400   | 196446000000  | Prague              |
+| Denmark                       | Europe        | 43094   | 5634437    | 314889000000  | Copenhagen          |
+| Djibouti                      | Africa        | 23200   | 886000     | 1361000000    | Djibouti            |
+| Dominica                      | Caribbean     | 751     | 71293      | 499000000     | Roseau              |
+| Dominican Republic            | Caribbean     | 48671   | 9445281    | 58898000000  
 
 Contents
 
@@ -23,3 +70,14 @@ Contents
     12 Matching name and capital
     13 All the vowels
     14 What Next
+
+
+ 1. Show the name for the countries that have a population of at least 200 million. 200 million is 200000000, there are eight zeros. 
+ select name from world where population>=200000000;
+
+ 2.  Give the name and the per capita GDP for those countries with a population of at least 200 million. 
+select name, gdp/population as per_capital_GDP from world where population>=200000000;
+
+3.Show the name and population in millions for the countries of the continent 'South America'. Divide the population by 1000000 to get population in millions. 
+select name, population/1000000 as population_in_millions from world where continent='south america';
+ 
